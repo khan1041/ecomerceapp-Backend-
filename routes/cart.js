@@ -4,7 +4,7 @@
 import express from "express";
 import { isAuth } from "../middlewares/isAuth.js";
 
-import { addToCart,fetchCart,removeFromCart,updateCart } from "../controller/Cart.js";
+import { addToCart,fetchCart,removeFromCart,updateCart } from "../controller/cart.js";
 const router = express.Router();
 
 router.post("/cart/add", isAuth, addToCart);
